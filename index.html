@@ -81,6 +81,14 @@
         <button id="finishTab" aria-pressed="false">Finish</button>
         <button id="sceneTab" aria-pressed="false">Scene</button>
       </div>
+      <style>
+.panel-title:has(#feedback:not([hidden])) { gap:6px }
+.panel-title:has(#feedback:not([hidden])) .tabs { gap:3px; min-width:0 }
+.panel-title:has(#feedback:not([hidden])) .tabs button { font-size:var(--small) }
+#feedback:not([hidden]) { display:flex; align-items:center; min-height:36px; padding:0 3px; font-size:var(--small); color:var(--accent-text); text-underline-offset:3px }
+#feedback:hover { color:var(--text) }
+      </style>
+      <a id="feedback" href="feedback.html" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="Feedback (opens in a new tab)">Feedback</a>
       <button id="collapse" data-icon="collapse" class="icon" aria-label="Hide inspector" title="Hide inspector"></button>
     </div>
     <div class="scroll">
